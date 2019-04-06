@@ -1,0 +1,3 @@
+◆ Descomposición de cada historia de usuario en tareas
+
+![](https://lh6.googleusercontent.com/Q0BjZIuMwJskClEMq0a1u3Z2cBkSYW4HzIxzlDbjARcF7NIvFhyu2_XmIwoNPEKxrw77F70uexa6qXi8N32flC2oW2ln1lUfD7kjrcnCukECvflBLZPJdssGKa_qy5NdqlvaZsAm)
